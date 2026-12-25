@@ -1,3 +1,4 @@
+import { LatestArticlesSection } from '@/components/seo/crawl-links'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Bookmark, Building2, Compass, FileText, Globe2, Image as ImageIcon, LayoutGrid, MapPin, PenLine, Quote, ShieldCheck, Sparkles, Star, Tag, User } from 'lucide-react'
@@ -414,7 +415,7 @@ function EditorialHome({ primaryTask, articlePosts }: { primaryTask?: EnabledTas
             <div className="space-y-5">
               {side.length ? (
                 side.map((post) => (
-                  <Link key={post.id} href={`/articles/${post.slug}`} className="block border-b border-slate-200/70 pb-5 last:border-b-0 last:pb-0">
+                  <Link key={post.id} href={`/article/${post.slug}`} className="block border-b border-slate-200/70 pb-5 last:border-b-0 last:pb-0">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-violet-700/80">Feature</p>
                     <h3 className="mt-2 text-lg font-semibold text-slate-900">{post.title}</h3>
                     <p className={`mt-2 text-sm leading-7 ${tone.muted}`}>{post.summary || 'Long-form perspective with a calmer reading rhythm.'}</p>
@@ -437,7 +438,7 @@ function EditorialHome({ primaryTask, articlePosts }: { primaryTask?: EnabledTas
                 <p className="text-xs font-semibold uppercase tracking-[0.24em] text-violet-700/80">Lead story</p>
                 <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{lead.title}</h2>
                 <p className={`mt-4 text-sm leading-8 sm:text-base ${tone.muted}`}>{lead.summary || 'A deliberate lead story surface with room for a proper narrative setup.'}</p>
-                <Link href={`/articles/${lead.slug}`} className={`mt-8 inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold ${tone.action}`}>
+                <Link href={`/article/${lead.slug}`} className={`mt-8 inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold ${tone.action}`}>
                   Read article
                   <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -453,14 +454,14 @@ function EditorialHome({ primaryTask, articlePosts }: { primaryTask?: EnabledTas
                 <p className="text-xs font-semibold uppercase tracking-[0.24em] text-violet-700/80">From pixels to personality</p>
                 <h2 className="mt-2 text-3xl font-semibold tracking-[-0.04em] text-slate-900">Latest articles from the Flux desk.</h2>
               </div>
-              <Link href="/articles" className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold ${tone.action}`}>
+              <Link href="/article" className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold ${tone.action}`}>
                 See all
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
             <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {blogPosts.map((item) => (
-                <Link key={item.id} href={`/articles/${item.slug}`} className={`group flex flex-col overflow-hidden ${tone.panel}`}>
+                <Link key={item.id} href={`/article/${item.slug}`} className={`group flex flex-col overflow-hidden ${tone.panel}`}>
                   <div className="relative aspect-video w-full overflow-hidden">
                     <ContentImage src={getPostImage(item)} alt={item.title} fill className="object-cover transition duration-500 group-hover:scale-[1.03]" />
                   </div>
@@ -706,6 +707,7 @@ export default async function HomePage() {
       {productKind === 'curation' ? (
         <CurationHome primaryTask={primaryTask} bookmarkPosts={bookmarkPosts} profilePosts={profilePosts} articlePosts={articlePosts} />
       ) : null}
+      <LatestArticlesSection />
       <Footer />
     </div>
   )
