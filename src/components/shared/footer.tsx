@@ -18,7 +18,7 @@ const taskIcons: Record<TaskKey, any> = {
   comment: FileText,
 }
 
-const platformArticleLinks = [{ name: 'Articles', href: '/articles', icon: FileText }]
+const platformArticleLinks = [{ name: 'Articles', href: '/article', icon: FileText }]
 
 const footerLinks = {
   platform: platformArticleLinks,

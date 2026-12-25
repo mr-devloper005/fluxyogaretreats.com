@@ -72,7 +72,7 @@ export default function HelpPage() {
               </Link>
             </Button>
             <Button variant="outline" asChild className="rounded-full border-slate-200/80 bg-white/80 px-7 py-6 text-sm font-semibold shadow-sm hover:border-violet-200/80">
-              <Link href="/articles">
+              <Link href="/article">
                 Browse articles
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>

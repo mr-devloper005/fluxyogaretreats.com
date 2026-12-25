@@ -14,7 +14,7 @@ export const siteContent = {
       'Editorial features, field notes, and practical guides for people who plan around breath, movement, and meaningful time away.',
     primaryCta: {
       label: 'Browse articles',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'About the publication',
@@ -53,7 +53,7 @@ export const siteContent = {
     ],
     primaryLink: {
       label: 'Open latest articles',
-      href: '/articles',
+      href: '/article',
     },
     secondaryLink: {
       label: 'Search the archive',
@@ -121,7 +121,7 @@ export const taskIntroCopy: Record<
       'Browse by category to compare posts in context, discover related content, and move between formats without losing your place.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Explore classifieds', href: '/classifieds' },
       { label: 'View profiles', href: '/profile' },
     ],
@@ -148,7 +148,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Business listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'View profiles', href: '/profile' },
     ],
   },
@@ -160,7 +160,7 @@ export const taskIntroCopy: Record<
       'Browse the latest visual updates, then continue into related stories or supporting pages for more context.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Explore listings', href: '/listings' },
       { label: 'Open classifieds', href: '/classifieds' },
     ],
@@ -174,7 +174,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Open listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Browse images', href: '/images' },
     ],
   },
@@ -186,7 +186,7 @@ export const taskIntroCopy: Record<
       'Use this section to organize helpful sources and discover connected content without leaving the broader site experience.',
     ],
     links: [
-      { label: 'Browse articles', href: '/articles' },
+      { label: 'Browse articles', href: '/article' },
       { label: 'Explore listings', href: '/listings' },
       { label: 'Open PDFs', href: '/pdf' },
     ],
@@ -199,7 +199,7 @@ export const taskIntroCopy: Record<
       'Browse by category to find relevant files quickly, then continue into related sections when you want more context.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'See listings', href: '/listings' },
       { label: 'Explore profiles', href: '/profile' },
     ],
@@ -213,7 +213,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Open listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'View PDFs', href: '/pdf' },
     ],
   },
@@ -225,7 +225,7 @@ export const taskIntroCopy: Record<
       'Use comments as supporting context beneath stories, then continue exploring related content from the same topic area.',
     ],
     links: [
-      { label: 'Explore articles', href: '/articles' },
+      { label: 'Explore articles', href: '/article' },
       { label: 'View listings', href: '/listings' },
       { label: 'See classifieds', href: '/classifieds' },
     ],
@@ -239,7 +239,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Business listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'PDF library', href: '/pdf' },
     ],
   },

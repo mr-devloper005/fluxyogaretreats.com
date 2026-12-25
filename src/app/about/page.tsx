@@ -49,7 +49,7 @@ export default function AboutPage() {
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <Link
-              href="/articles"
+              href="/article"
               className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#a855f7,#ec4899)] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_16px_44px_rgba(168,85,247,0.35)] transition hover:brightness-105"
             >
               Read the journal
